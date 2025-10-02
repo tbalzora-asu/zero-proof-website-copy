@@ -3,10 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>[Brand Name] — Alcohol-Free Mocktails</title>
   <meta name="description" content="Sophisticated, alcohol-free mocktails crafted for taste, ritual, and style." />
   <meta name="author" content="[GIT 450 WEB TEAM  Fall B 2025]" />
-  <title>ZeroProof — Alcohol-Free Mocktails</title>
+  <title> ZeroProof — Alcohol-Free Mocktails</title>
   <meta name="description" content="Bold mocktails for every mood — zero alcohol, maximum flavor." />
 
   <!-- Open Graph -->
@@ -30,8 +29,10 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
 
-  <!-- Stylesheet Link -->
+  <!-- JS/CSS Links -->
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="./styles/home.css" /> 
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 
 <body>
@@ -42,9 +43,9 @@
     <!-- ========== Header & Nav ========== -->
     <header role="banner" class="site-header">
         <div class="container header-row">
-            <a class="brand" href="/">[Brand Name]</a>
+            <a class="brand" href="">Saga V</a>
 
-            <!-- Mobile nav button -->
+            <!-- Mobile nav button // INSERT NAVIGATION HERE  -->
             <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle menu">
             <span class="nav-toggle-box" aria-hidden="true">
                 <span class="nav-toggle-bar"></span>
@@ -72,136 +73,220 @@
 
     <!-- Hero section -->
     <section class="hero">
-      <div class="container">
-        <h1>The Best Mocktails on the Block</h1>
-        <p class="hero-sub">Mocktails crafted with premium ingredients. 100% alcohol-free. 100% flavor-forward.</p>
-        <div class="cta-row">
-          <a href="/menu.html" class="button">Explore Menu</a>
-          <a href="/checkout.html" class="button button-ghost">Buy Now</a>
+        <div class="heading"> 
+          <h1>Welcome to the world of Saga V</h1>
+          <p class="hero-sub">Reimagining how people gather through story-driven <br>
+             mocktails that bring ritual, artistry and unforgettable flavor.</p>
+          <!--leads to product page-->
+          <button id="product-page-button" class="btn btn-primary">Discover Menu</button> 
+        </div> 
+        <div id="header-img-container">
+          <div id="circle-header-img">
+              <img src="Content/ContentTeam_Mocktail_V1-14.jpg" alt="Mocktail" />
+          </div>
+          <div id="polygon-header-img">
+              <img src="Content/background.jpeg" alt="background image" />
+          </div> 
         </div>
-      </div>
     </section>
 
     <!-- Product section -->
     <section class="products">
-      <div class="container">
-        <h2>Top Mocktails</h2>
-        <div class="product-grid">
-          <!-- Product card 1 -->
-          <article class="card">
-            <div class="card-media">
-              <img src="https://placehold.co/600x400?text=Mocktail+1" alt="Mocktail 1" />
-            </div>
-            <div class="card-body">
-              <h3>MockTail 1</h3>
-              <p>Example: Pineapple, coconut, lime & a splash of mint.</p>
-              <a href="/checkout.html" class="button">Buy Now</a>
-            </div>
-          </article>
-
-          <!-- Product card 2 -->
-          <article class="card">
-            <div class="card-media">
-              <img src="https://placehold.co/600x400?text=Mocktail+2" alt="Mocktail 2" />
-            </div>
-            <div class="card-body">
-              <h3>MockTail 2</h3>
-              <p>Example: Strawberries, soda, elderflower and citrus.</p>
-              <a href="/checkout.html" class="button">Buy Now</a>
-            </div>
-          </article>
-
-          <!-- Product card 3 -->
-          <article class="card">
-            <div class="card-media">
-              <img src="https://placehold.co/600x400?text=Mocktail+3" alt="Mocktail 3" />
-            </div>
-            <div class="card-body">
-              <h3>MockTail 3</h3>
-              <p>Example: Orange, hibiscus, pomegranate & fizz.</p>
-              <a href="/checkout.html" class="button">Buy Now</a>
-            </div>
-          </article>
-        </div>
+  <h2>Featured Drinks</h2>
+  <div id="product-grid">
+    <!-- Product card 1 -->
+    <article class="card">
+      <div class="card-media">
+        <img src="Content/ContentTeam_Mocktail_V1-1.jpg" alt="Mocktail 1" />
       </div>
-    </section>
+      <div class="card-body">
+        <h3>The Siren</h3>
+        <a href="/zero-proof-website/checkout.html" class="button">Buy Now</a>
+      </div>
+    </article>
+
+    <!-- Product card 2 -->
+    <article class="card">
+      <div class="card-media">
+        <img src="Content/contentTeam_Deliverables.jpg" alt="Mocktail 2" />
+      </div>
+      <div class="card-body">
+        <h3>The Magician</h3>
+        <a href="/zero-proof-website/checkout.html" class="button">Buy Now</a>
+      </div>
+    </article>
+  </div>
+
+  <!-- View All Button -->
+  <div class="view-all-wrapper">
+    <button id="view-all" class="button">View All</button>
+  </div>
+</section>
+
+    <!--ingredients section-->
+    <section id="ingredients">
+        <h3> Six Unique Flavor Profiles </h3> 
+        <div id="ingredients-container"> 
+            <div class="circle-photo"> <img src="assets/the-fool.jpg" alt="img"> </div> 
+            <div class="circle-photo"> <img src="assets/the-magician.jpg" alt="img"> </div> 
+            <div class="circle-photo"> <img src="assets/the-oracle.jpg" alt="img"> </div> 
+            <div class="circle-photo"> <img src="assets/the-siren.jpg" alt="img"> </div> 
+            <div class="circle-photo"> <img src="assets/the-sun.jpg" alt="img"> </div> 
+            <div class="circle-photo"> <img src="Content/ContentTeam_Mocktail_V1-9.jpg" alt="img"> </div> 
+        </div> 
+    </section> 
+
+    <!-- Amazon promo section -->
+    <section id="amazon-promo">
+  <div class="promo-left">
+    <h3>Saga V: Now on Amazon</h3>
+    <p>Saga V has partnered with Amazon to share the magic with even more people ready to go on a journey.</p>
+    <a href="https://amazon.com" target="_blank" class="button">Shop on Amazon</a>
+  </div>
+
+  <div class="promo-right">
+    <div class="overlay">
+      <h3>All Drinks <br> Available Now</h3>
+    </div>
+    <img src="Content/ContentTeam_Mocktail_V1-4.jpg" alt="Saga V Drinks on Amazon">
+  </div>
+</section>
+
+    <!-- blog highlight section -->
+     <section id="blog-highlight"> 
+      <h3> Blog Highlight </h3> 
+
+      <div id="carousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://placehold.co/700x500?text=blogpost1" alt="img">
+          </div>
+          <div class="carousel-item">
+            <img src="https://placehold.co/700x500?text=blogpost2" alt="img">
+          </div>
+          <div class="carousel-item">
+            <img src="https://placehold.co/700x500?text=blogpost3" alt="img">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+      </section> 
+
+    <!-- Value propositions section -->
+      <section id="value-props">
+          <div class="value-grid">
+            <div class="value-item">
+              <img src="https://placehold.co/80x80?text=Icon" alt="Premium Alternative">
+              <p>Premium Alternative</p>
+            </div>
+          <div class="value-item">
+            <img src="https://placehold.co/80x80?text=Icon" alt="Natural & Functional">
+            <p>Natural & Functional</p>
+          </div>
+          <div class="value-item">
+            <img src="https://placehold.co/80x80?text=Icon" alt="Bold Flavors">
+            <p>Bold Flavors</p>
+          </div>
+          <div class="value-item">
+            <img src="https://placehold.co/80x80?text=Icon" alt="Story-Driven">
+            <p>Story-Driven</p>
+          </div>
+          <div class="value-item">
+            <img src="https://placehold.co/80x80?text=Icon" alt="Inclusive & Social">
+            <p>Inclusive & Social</p>
+          </div>
+          <div class="value-item">
+            <img src="https://placehold.co/80x80?text=Icon" alt="Wellness with Style">
+            <p>Wellness with Style</p>
+          </div>
+        </div>
+      </section>
+
+          <!-- Inspired by Tarot cards-->
+          <section id="tarot-cards">
+  <!-- Tarot Card Section -->
+<section id="tarot-cards">
+  <img src="Content/Moodboard banner.png" alt="Tarot Moodboard Banner" class="tarot-banner">
+</section>
+
+</section>
+
+<!-- Catchphrase & Newsletter Section -->
+<section id="last-section">
+
+  <!-- Catchphrase -->
+  <section id="catchphrase"> 
+    <h4>
+      Inspired by tarot archetypes and crafted like a luxury spirit, our
+      identity blends artistry, mystery and inclusivity.
+    </h4> 
+    <h2>Saga V</h2> 
+  </section> 
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <h4>JOIN OUR EMAIL LIST</h4>
+    <p>Subscribe to start your journey</p>
+    <form class="email-signup">
+      <input type="email" id="email" name="email" placeholder="email@address.com" required>
+      <button type="submit" class="btn btn-primary">SUBSCRIBE</button>
+    </form>
+  </section>
+
+</section>
+
   </main>
 
-  <!-- Footer -->
+  <!-- Footer ADD FOOTER HERE  -->
   <footer class="site-footer">
-    <div class="container">
-      <p>© <time datetime="2025">2025</time> GIT 450 WEB TEAM FALL B. All rights reserved.</p>
-
-    <h2>Social Media Links</h2>
-    <ul id="social">
-      <li>
-        <a href="https://instagram.com" target="_blank" aria-label="Instagram">
-        <!-- add an SVG for Instagram from https://tablericons.com/ -->
-
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          width="32"
-          height="32"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="#007aff"
-          stroke-width="1"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        >
-          <path d="M4 4m0 4a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4z" />
-          <path d="M12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
-          <path d="M16.5 7.5l0 .01" />
-        </svg>
-
-        </a>
-      </li>
-      
-      <li>
-        <a href="https://twitter.com" target="_blank" aria-label="Twitter">
-        <!-- add an SVG for Twitter from https://tablericons.com/ -->
-
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          width="32"
-          height="32"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="#007aff"
-          stroke-width="1"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        >
-          <path d="M22 4.01c-1 .49 -1.98 .689 -3 .99c-1.121 -1.265 -2.783 -1.335 -4.38 -.737s-2.643 2.06 -2.62 3.737v1c-3.245 .083 -6.135 -1.395 -8 -4c0 0 -4.182 7.433 4 11c-1.872 1.247 -3.739 2.088 -6 2c3.308 1.803 6.913 2.423 10.034 1.517c3.58 -1.04 6.522 -3.723 7.651 -7.742a13.84 13.84 0 0 0 .497 -3.753c0 -.249 1.51 -2.772 1.818 -4.013z" />
-        </svg>
-
-       </a>
-     </li>
-   
-     <li>
-       <a href="https://facebook.com" target="_blank" aria-label="Facebook">
-       <!-- add an SVG for Facebook from https://tablericons.com/ -->
-
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          width="32"
-          height="32"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="#007aff"
-          stroke-width="1"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        >
-          <path d="M7 10v4h3v7h4v-7h3l1 -4h-4v-2a1 1 0 0 1 1 -1h3v-4h-3a5 5 0 0 0 -5 5v2h-3" />
-        </svg>
-
-       </a>
-     </li>
-    </ul>
+  <div class="footer-container">
+    <div class="footer-left">
+      <p>&copy; 2025 Saga V Mocktails — Non-Alcoholic Beverages</p>
+      <p>If you have any questions or require further assistance, please don’t hesitate to reach out to us at <a href="mailto:sagvmocktails@gmail.com">sagvmocktails@gmail.com</a></p>
     </div>
-  </footer>
 
+    <div class="footer-links">
+      <ul>
+        <li><a href="/faq.html">FAQ</a></li>
+        <li><a href="/contact.html">Contact Us</a></li>
+        <li><a href="/privacy.html">Privacy Policy</a></li>
+        <li><a href="/terms.html">Terms of Service</a></li>
+      </ul>
+      <ul>
+        <li><a href="/about.html">About Us</a></li>
+        <li><a href="/blog.html">Blog</a></li>
+        <li><a href="/products.html">Products</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-right">
+      <div class="footer-logo">
+        <img src="Logos/logo2.png" alt="Saga V Logo">
+      </div>
+      <div class="footer-social">
+        <a href="#"><img src="https://placehold.co/24x24?text=IG" alt="Instagram"></a>
+        <a href="#"><img src="https://placehold.co/24x24?text=FB" alt="Facebook"></a>
+        <a href="#"><img src="https://placehold.co/24x24?text=TW" alt="Twitter"></a>
+      </div>
+    </div>
+  </div>
+  </footer>
+  <!-- script tags -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
   <script src="script.js" defer></script>
+
+
 </body>
 </html>
